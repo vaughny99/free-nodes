@@ -9,12 +9,15 @@
 
 * 🌐 **MatrixCloud 官网发布页**：[https://matrixcloud.shop](https://matrixcloud.shop) *(建议 Bookmark 浏览器书签)*
 * 🧪 **1 元体验套餐**：新用户专属仅需 **￥1.00**，全节点低门槛无封锁测试！
+*  🏷️ **全场限时 85 折优惠码**：`RS8HBfbP` *(结账时输入立减)*
 * 💬 **官方 Telegram 联络**：[@bobteo166](https://t.me/bobteo166) *(节点状态与售后支持)*
 
 ---
 
 ## ⚡ 核心特性 | 技术细节与服务保障
 
+| 核心特性 | 技术细节与服务保障 |
+| :--- | :--- |
 | **🏎️ 优质专线** | 部署香港、日本、美国、新加坡等多国高性能节点（含 CMI / PCCW 等顶级线路），晚高峰 4K 秒开。 |
 | **🤖 AI 访问风控优化** | 深度优化 IP 纯净度，完美解决 OpenAI (ChatGPT) 及 Claude 提示 `403 Forbidden` 问题。 |
 | **🎬 全球流媒体解锁** | 完美解锁 Netflix、Disney+、YouTube Premium、HBO、TikTok 等全球主流流媒体平台。 |
