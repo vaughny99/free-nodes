@@ -15,7 +15,6 @@
 
 ## ⚡ 核心特性 | 技术细节与服务保障
 
-| :--- | :--- |
 | **🏎️ 优质专线** | 部署香港、日本、美国、新加坡等多国高性能节点（含 CMI / PCCW 等顶级线路），晚高峰 4K 秒开。 |
 | **🤖 AI 访问风控优化** | 深度优化 IP 纯净度，完美解决 OpenAI (ChatGPT) 及 Claude 提示 `403 Forbidden` 问题。 |
 | **🎬 全球流媒体解锁** | 完美解锁 Netflix、Disney+、YouTube Premium、HBO、TikTok 等全球主流流媒体平台。 |
